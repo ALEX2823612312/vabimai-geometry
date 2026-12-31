@@ -14,3 +14,4 @@ jobs:
         with:
           dotnet-version: 8.0.x
       - run: dotnet run --project tests -c Release
+      - run: dotnet pack src -c Release --no-restore

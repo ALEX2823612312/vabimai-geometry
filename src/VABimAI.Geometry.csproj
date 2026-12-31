@@ -1,5 +1,16 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
+    <Version>0.1.0</Version>
+    <Authors>ALEX2823612312</Authors>
+    <Description>Clip convex cells, compute cut volumes and check planar meshes in .NET 8.</Description>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <PackageTags>bim geometry computational-geometry mesh convex-polyhedra csharp dotnet</PackageTags>
+    <PackageProjectUrl>https://github.com/ALEX2823612312/vabimai-geometry</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ALEX2823612312/vabimai-geometry.git</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md;../LICENSE" Pack="true" PackagePath="" />
+  </ItemGroup>
 </Project>
